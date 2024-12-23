@@ -6,6 +6,7 @@
 >
 > Les concepts présentés ici sont le fruit de plusieurs années d'expérience en développement d'applications d'entreprise.
 > Bien que la `Clean Architecture` soit puissante, elle n'est pas une solution universelle. Chaque projet a ses propres besoins et contraintes qu'il faut prendre en compte.
+>
 > Une documentation complète est en préparation (un peu ambitieux).
 
 ## Pourquoi cet article ?
