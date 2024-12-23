@@ -49,7 +49,7 @@ Bien qu'il n'existe pas de modèle unique, la `Clean Architecture` propose des p
 ### Méthodologies de développement et Clean Architecture 🏗️
 
 > ⚠️ Prenez bien connaissance de ce qui suit.
-> ⛔ J'insiste sur ce point car c'est un sujet tr��s important.
+> ⛔ J'insiste sur ce point car c'est un sujet très important.
 
 La Clean Architecture intègre tout un écosystème de méthodologies complémentaires.
 Elle représente une approche architecturale avancée qui nécessite une expertise approfondie et une maîtrise de multiples concepts.
