@@ -1,3 +1,5 @@
+![Bandeau Clean Architecture](https://github.com/giak/user-story-mapping-clean/blob/main/docs/clean-architecture-typescript/img/clean_architecture_introduction.png)
+
 # La Clean Architecture, une brève introduction 🏗️
 
 > ⚠️ **Disclaimer**
